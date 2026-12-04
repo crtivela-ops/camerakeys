@@ -469,3 +469,10 @@ button.cart-item-remove,
 @media (min-width: 960px) {
   #strobe-guides .grid { grid-template-columns: repeat(2, 1fr); max-width: 640px; margin-inline: auto; }
 }
+
+/* Render images (1200x776) */
+.shot img { aspect-ratio: 1200 / 776; }
+.shot { max-width: 320px; }
+.grid > li.unavailable .pending-note { margin-top: 10px; }
+#cards .set { margin-top: 44px; margin-bottom: 8px; }
+#cards .set + .product-group { margin-top: 48px; }

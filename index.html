@@ -22,7 +22,7 @@
   <link rel="canonical" href="https://camerakeys.com/">
   <meta name="theme-color" content="#111111">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261204b">
+  <link rel="stylesheet" href="css/styles.css?v=20261204c">
   <style>
     .rotator { position: relative; width: min(560px, 92vw); aspect-ratio: 5 / 4; margin: 8px auto 28px; border-radius: 8px; overflow: hidden; background: #1c1c1c; }
     .rotator img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; opacity: 0; transition: opacity 1s ease; }
@@ -87,7 +87,7 @@
 
           <li id="sunny-16">
             <figure class="shot">
-              <picture><source srcset="assets/products/sunny-16-photo.webp" type="image/webp"><img src="assets/products/sunny-16-photo.jpg" width="1120" height="896" alt="Photo of the Sunny 16 keychain: a white 3D-printed card with raised yellow lettering, weather icons and an f-stop scale, on a silver clasp, held in a hand."></picture>
+              <picture><source srcset="assets/products/renders/sunny-16.webp" type="image/webp"><img src="assets/products/renders/sunny-16.jpg" width="1200" height="776" alt="Sunny 16 keychain card: white card with yellow text, weather icons for f/16, f/11, f/8 and f/5.6, and the rule shutter equals 1/ISO." loading="lazy"></picture>
             </figure>
             <h3>Sunny 16</h3>
             <p class="desc">The sunny-16 rule: in bright sun, set the aperture to f/16 and the shutter to 1/ISO, then open up as the light falls, toward overcast.</p>
@@ -96,17 +96,17 @@
             <button type="button" class="buy add-to-cart" data-id="sunny16" aria-label="Add Sunny 16 to cart">Add to cart</button>
           </li>
 
-          <li id="brighter-vs-darker" class="pending">
-            <figure class="shot pending-shot" role="img" aria-label="Brighter vs Darker keychain card: photo coming soon">
-              <span>Photo coming soon</span>
+          <li id="brighter-vs-darker" class="unavailable">
+            <figure class="shot">
+              <picture><source srcset="assets/products/renders/brighter-vs-darker.webp" type="image/webp"><img src="assets/products/renders/brighter-vs-darker.jpg" width="1200" height="776" alt="Brighter vs Darker keychain card: white card with yellow BRIGHTER and blue DARKER, and aperture, ISO and shutter scales." loading="lazy"></picture>
             </figure>
             <h3>Brighter vs Darker</h3>
             <p class="pending-note">Not yet available to order.</p>
           </li>
 
-          <li id="low-light" class="pending">
-            <figure class="shot pending-shot" role="img" aria-label="Low Light keychain card: photo coming soon">
-              <span>Photo coming soon</span>
+          <li id="low-light" class="unavailable">
+            <figure class="shot">
+              <picture><source srcset="assets/products/renders/low-light.webp" type="image/webp"><img src="assets/products/renders/low-light.jpg" width="1200" height="776" alt="Low Light keychain card: black card with yellow text for handheld shooting, with a NOISE gradient word and an ISO scale from 800 to 12800." loading="lazy"></picture>
             </figure>
             <h3>Low Light</h3>
             <p class="pending-note">Not yet available to order.</p>
@@ -121,7 +121,7 @@
 
           <li id="depth-of-field">
             <figure class="shot">
-              <picture><source srcset="assets/products/depth-of-field-photo.webp" type="image/webp"><img src="assets/products/depth-of-field-photo.jpg" width="1120" height="896" alt="Photo of the Depth of Field keychain: a white 3D-printed card with raised red lettering, aperture icons from f/2.8 to f/16, on a silver clasp, held in a hand."></picture>
+              <picture><source srcset="assets/products/renders/depth-of-field.webp" type="image/webp"><img src="assets/products/renders/depth-of-field.jpg" width="1200" height="776" alt="Depth of Field keychain card: blue card with white text, aperture icons from f/2.8 to f/16, and shallow more blur versus deep in focus." loading="lazy"></picture>
             </figure>
             <h3>Depth of Field</h3>
             <p class="desc">How aperture shapes focus: a wide opening such as f/2.8 gives a shallow field with more blur; a smaller opening such as f/16 keeps more of the scene sharp.</p>
@@ -132,7 +132,7 @@
 
           <li id="action">
             <figure class="shot">
-              <picture><source srcset="assets/products/action-photo.webp" type="image/webp"><img src="assets/products/action-photo.jpg" width="1120" height="896" alt="Photo of the Action keychain: a white 3D-printed card with raised blue lettering and a shutter speed scale from 1/2 to 1/500, on a silver clasp, held in a hand."></picture>
+              <picture><source srcset="assets/products/renders/action.webp" type="image/webp"><img src="assets/products/renders/action.jpg" width="1200" height="776" alt="Action keychain card: white card with blue text, a blur-to-sharp motion scale and shutter speeds from 1/2 to 1/500." loading="lazy"></picture>
             </figure>
             <h3>Action</h3>
             <p class="desc">Shutter speed and motion: slower speeds such as 1/2 second smear movement; faster speeds such as 1/500 freeze it sharp.</p>
@@ -141,9 +141,9 @@
             <button type="button" class="buy add-to-cart" data-id="action" aria-label="Add Action to cart">Add to cart</button>
           </li>
 
-          <li id="nighttime" class="pending">
-            <figure class="shot pending-shot" role="img" aria-label="Nighttime keychain card: photo coming soon">
-              <span>Photo coming soon</span>
+          <li id="nighttime" class="unavailable">
+            <figure class="shot">
+              <picture><source srcset="assets/products/renders/nighttime.webp" type="image/webp"><img src="assets/products/renders/nighttime.jpg" width="1200" height="776" alt="Nighttime keychain card: black card with yellow text, a white moon, tripod icon, ISO 100, f/11 and exposure times from 1 to 30 seconds." loading="lazy"></picture>
             </figure>
             <h3>Nighttime</h3>
             <p class="pending-note">Not yet available to order.</p>
@@ -153,21 +153,27 @@
           </ul>
         </div>
 
+        <p class="set">
+          <a class="buy buy-link" href="https://buy.stripe.com/dRmdR91JU3fqbAa85M0Ba05" aria-label="Buy the full set for $45">Buy the set</a>
+          <button type="button" class="buy add-to-cart" data-id="set" aria-label="Add the full set to cart">Add the set to cart</button>
+          <span class="note">All three for $45</span>
+        </p>
+
         <div class="product-group" id="strobe-guides">
           <h2>Strobe Guides</h2>
           <ul class="grid">
 
-          <li id="strobe-digital" class="pending">
-            <figure class="shot pending-shot" role="img" aria-label="Strobe Digital keychain card: photo coming soon">
-              <span>Photo coming soon</span>
+          <li id="strobe-digital" class="unavailable">
+            <figure class="shot">
+              <picture><source srcset="assets/products/renders/strobe-digital.webp" type="image/webp"><img src="assets/products/renders/strobe-digital.jpg" width="1200" height="776" alt="Strobe Digital keychain card: light slate card with red text and a black DIGITAL, shutter 1/200, ISO 200, with an f/2.8 to f/22 scale." loading="lazy"></picture>
             </figure>
             <h3>Strobe Digital</h3>
             <p class="pending-note">Not yet available to order.</p>
           </li>
 
-          <li id="strobe-film" class="pending">
-            <figure class="shot pending-shot" role="img" aria-label="Strobe Film keychain card: photo coming soon">
-              <span>Photo coming soon</span>
+          <li id="strobe-film" class="unavailable">
+            <figure class="shot">
+              <picture><source srcset="assets/products/renders/strobe-film.webp" type="image/webp"><img src="assets/products/renders/strobe-film.jpg" width="1200" height="776" alt="Strobe Film keychain card: yellow card with red text and a white FILM, shutter 1/60, ASA 100, with an f/2.8 to f/16 scale." loading="lazy"></picture>
             </figure>
             <h3>Strobe Film</h3>
             <p class="pending-note">Not yet available to order.</p>
@@ -176,11 +182,6 @@
           </ul>
         </div>
 
-        <p class="set">
-          <a class="buy buy-link" href="https://buy.stripe.com/dRmdR91JU3fqbAa85M0Ba05" aria-label="Buy the full set for $45">Buy the set</a>
-          <button type="button" class="buy add-to-cart" data-id="set" aria-label="Add the full set to cart">Add the set to cart</button>
-          <span class="note">All three for $45</span>
-        </p>
       </div>
     </section>
   </main>
