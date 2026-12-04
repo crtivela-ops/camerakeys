@@ -55,6 +55,19 @@ test('toForm encodes nested Stripe-style fields', () => {
   const form = __test.toForm({
     mode: 'payment',
     shipping_address_collection: { allowed_countries: ['US'] },
+    shipping_options: [
+      {
+        shipping_rate_data: {
+          display_name: 'US Shipping',
+          type: 'fixed_amount',
+          fixed_amount: { amount: 499, currency: 'usd' },
+          delivery_estimate: {
+            minimum: { unit: 'business_day', value: 3 },
+            maximum: { unit: 'business_day', value: 5 },
+          },
+        },
+      },
+    ],
     line_items: [
       {
         quantity: 2,
@@ -69,6 +82,14 @@ test('toForm encodes nested Stripe-style fields', () => {
   const text = form.toString();
   assert.match(text, /mode=payment/);
   assert.match(text, /shipping_address_collection%5Ballowed_countries%5D%5B0%5D=US/);
+  assert.match(text, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bdisplay_name%5D=US\+Shipping/);
+  assert.match(text, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Btype%5D=fixed_amount/);
+  assert.match(text, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bfixed_amount%5D%5Bamount%5D=499/);
+  assert.match(text, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bfixed_amount%5D%5Bcurrency%5D=usd/);
+  assert.match(text, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bdelivery_estimate%5D%5Bminimum%5D%5Bunit%5D=business_day/);
+  assert.match(text, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bdelivery_estimate%5D%5Bminimum%5D%5Bvalue%5D=3/);
+  assert.match(text, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bdelivery_estimate%5D%5Bmaximum%5D%5Bunit%5D=business_day/);
+  assert.match(text, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bdelivery_estimate%5D%5Bmaximum%5D%5Bvalue%5D=5/);
   assert.match(text, /line_items%5B0%5D%5Bquantity%5D=2/);
   assert.match(text, /line_items%5B0%5D%5Bprice_data%5D%5Bcurrency%5D=usd/);
   assert.match(text, /line_items%5B0%5D%5Bprice_data%5D%5Bunit_amount%5D=2000/);
@@ -142,6 +163,12 @@ test('creates a session with server-side prices and returns the Stripe URL', asy
     assert.match(body, /success_url=https%3A%2F%2Fcamerakeys.com%2Fthanks.html%3Fsession_id%3D%7BCHECKOUT_SESSION_ID%7D/);
     assert.match(body, /cancel_url=https%3A%2F%2Fcamerakeys.com%2F%23cards/);
     assert.match(body, /shipping_address_collection%5Ballowed_countries%5D%5B0%5D=US/);
+    assert.match(body, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bdisplay_name%5D=US\+Shipping/);
+    assert.match(body, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Btype%5D=fixed_amount/);
+    assert.match(body, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bfixed_amount%5D%5Bamount%5D=499/);
+    assert.match(body, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bfixed_amount%5D%5Bcurrency%5D=usd/);
+    assert.match(body, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bdelivery_estimate%5D%5Bminimum%5D%5Bvalue%5D=3/);
+    assert.match(body, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bdelivery_estimate%5D%5Bmaximum%5D%5Bvalue%5D=5/);
     assert.match(body, /line_items%5B0%5D%5Bquantity%5D=2/);
     assert.match(body, /line_items%5B0%5D%5Bprice_data%5D%5Bunit_amount%5D=2000/);
     assert.match(body, /line_items%5B0%5D%5Bprice_data%5D%5Bproduct_data%5D%5Bname%5D=Sunny\+16/);

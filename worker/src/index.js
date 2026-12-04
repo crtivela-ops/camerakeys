@@ -140,6 +140,19 @@ async function createSession(items, env) {
     success_url: SUCCESS_URL,
     cancel_url: CANCEL_URL,
     shipping_address_collection: { allowed_countries: ['US'] },
+    shipping_options: [
+      {
+        shipping_rate_data: {
+          display_name: 'US Shipping',
+          type: 'fixed_amount',
+          fixed_amount: { amount: 499, currency: 'usd' },
+          delivery_estimate: {
+            minimum: { unit: 'business_day', value: 3 },
+            maximum: { unit: 'business_day', value: 5 },
+          },
+        },
+      },
+    ],
     line_items: lineItemsFor(items, env),
   });
 
