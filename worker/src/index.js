@@ -12,6 +12,11 @@ const CATALOG = {
   sunny16: { name: 'Sunny 16', unit_amount: 2000, priceEnv: 'STRIPE_PRICE_SUNNY16' },
   dof: { name: 'Depth of Field', unit_amount: 2000, priceEnv: 'STRIPE_PRICE_DOF' },
   action: { name: 'Action', unit_amount: 2000, priceEnv: 'STRIPE_PRICE_ACTION' },
+  brighter: { name: 'Brighter vs Darker', unit_amount: 2000, priceEnv: 'STRIPE_PRICE_BRIGHTER' },
+  lowlight: { name: 'Low Light', unit_amount: 2000, priceEnv: 'STRIPE_PRICE_LOWLIGHT' },
+  nighttime: { name: 'Nighttime', unit_amount: 2000, priceEnv: 'STRIPE_PRICE_NIGHTTIME' },
+  strobedigital: { name: 'Strobe Digital', unit_amount: 2000, priceEnv: 'STRIPE_PRICE_STROBEDIGITAL' },
+  strobefilm: { name: 'Strobe Film', unit_amount: 2000, priceEnv: 'STRIPE_PRICE_STROBEFILM' },
   set: { name: 'Full set', unit_amount: 4500, priceEnv: 'STRIPE_PRICE_SET' },
 };
 

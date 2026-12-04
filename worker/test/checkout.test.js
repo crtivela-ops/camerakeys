@@ -232,3 +232,17 @@ test('a fake sk_test key produces Stripe 401 and the expected request shape', as
     globalThis.fetch = original;
   }
 });
+
+test('all eight cards are in the catalog at $20 and build eight inline line items', () => {
+  const ids = ['sunny16', 'dof', 'action', 'brighter', 'lowlight', 'nighttime', 'strobedigital', 'strobefilm'];
+  for (const id of ids) {
+    assert.equal(__test.CATALOG[id].unit_amount, 2000, id);
+  }
+  const items = __test.parseItems({ items: ids.map((id) => ({ id, qty: 1 })) });
+  const lines = __test.lineItemsFor(items, {});
+  assert.equal(lines.length, 8);
+  assert.deepEqual(
+    lines.map((l) => l.price_data.product_data.name),
+    ['Sunny 16', 'Depth of Field', 'Action', 'Brighter vs Darker', 'Low Light', 'Nighttime', 'Strobe Digital', 'Strobe Film']
+  );
+});
