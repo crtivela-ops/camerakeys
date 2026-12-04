@@ -441,3 +441,18 @@ button.cart-item-remove,
   .cart-toggle { top: 10px; right: 8px; }
   .cart-enabled h1 { padding-inline: 72px; }
 }
+
+/* Product sections (manual / creative / strobe) */
+.product-group + .product-group { margin-top: 56px; }
+.product-group h2 { margin-bottom: 28px; }
+.grid > li.pending { opacity: 0.9; }
+.pending-shot {
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 5 / 4; border: 1px dashed #3a3a3a;
+  color: var(--muted); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.pending-note { margin-top: 8px; color: var(--muted); font-size: 0.95rem; }
+@media (min-width: 960px) {
+  #manual-exposure .grid { grid-template-columns: repeat(4, 1fr); }
+  #creative-exposure .grid, #strobe-guides .grid { grid-template-columns: repeat(2, 1fr); max-width: 640px; margin-inline: auto; }
+}
