@@ -452,7 +452,20 @@ button.cart-item-remove,
   color: var(--muted); font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
 }
 .pending-note { margin-top: 8px; color: var(--muted); font-size: 0.95rem; }
+#about,
+#manual-exposure,
+#creative-exposure,
+#strobe-guides {
+  scroll-margin-top: 24px;
+}
+@media (max-width: 600px) {
+  .hero nav { gap: 8px 18px; }
+  .hero nav a { font-size: 0.95rem; }
+}
+@media (min-width: 640px) {
+  #manual-exposure .grid,
+  #creative-exposure .grid { grid-template-columns: repeat(3, 1fr); }
+}
 @media (min-width: 960px) {
-  #manual-exposure .grid { grid-template-columns: repeat(4, 1fr); }
-  #creative-exposure .grid, #strobe-guides .grid { grid-template-columns: repeat(2, 1fr); max-width: 640px; margin-inline: auto; }
+  #strobe-guides .grid { grid-template-columns: repeat(2, 1fr); max-width: 640px; margin-inline: auto; }
 }
