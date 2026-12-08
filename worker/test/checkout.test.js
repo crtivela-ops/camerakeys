@@ -170,7 +170,7 @@ test('creates a session with server-side prices and returns the Stripe URL', asy
     assert.match(body, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bdelivery_estimate%5D%5Bminimum%5D%5Bvalue%5D=3/);
     assert.match(body, /shipping_options%5B0%5D%5Bshipping_rate_data%5D%5Bdelivery_estimate%5D%5Bmaximum%5D%5Bvalue%5D=5/);
     assert.match(body, /line_items%5B0%5D%5Bquantity%5D=2/);
-    assert.match(body, /line_items%5B0%5D%5Bprice_data%5D%5Bunit_amount%5D=2000/);
+    assert.match(body, /line_items%5B0%5D%5Bprice_data%5D%5Bunit_amount%5D=1000/);
     assert.match(body, /line_items%5B0%5D%5Bprice_data%5D%5Bproduct_data%5D%5Bname%5D=Sunny\+16/);
     assert.match(body, /line_items%5B1%5D%5Bquantity%5D=1/);
     assert.match(body, /line_items%5B1%5D%5Bprice_data%5D%5Bunit_amount%5D=4500/);
@@ -260,10 +260,10 @@ test('a fake sk_test key produces Stripe 401 and the expected request shape', as
   }
 });
 
-test('all eight cards are in the catalog at $20 and build eight inline line items', () => {
+test('all eight cards are in the catalog at $10 and build eight inline line items', () => {
   const ids = ['sunny16', 'dof', 'action', 'brighter', 'lowlight', 'nighttime', 'strobedigital', 'strobefilm'];
   for (const id of ids) {
-    assert.equal(__test.CATALOG[id].unit_amount, 2000, id);
+    assert.equal(__test.CATALOG[id].unit_amount, 1000, id);
   }
   const items = __test.parseItems({ items: ids.map((id) => ({ id, qty: 1 })) });
   const lines = __test.lineItemsFor(items, {});

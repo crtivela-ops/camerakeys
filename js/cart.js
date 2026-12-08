@@ -18,14 +18,14 @@
   var STORAGE_KEY = 'camerakeys-cart';
   var MAX_QTY = 10;
   var CATALOG = {
-    sunny16: { name: 'Sunny 16', price: 2000 },
-    dof: { name: 'Depth of Field', price: 2000 },
-    action: { name: 'Action', price: 2000 },
-    brighter: { name: 'Brighter vs Darker', price: 2000 },
-    lowlight: { name: 'Low Light', price: 2000 },
-    nighttime: { name: 'Nighttime', price: 2000 },
-    strobedigital: { name: 'Strobe Digital', price: 2000 },
-    strobefilm: { name: 'Strobe Film', price: 2000 },
+    sunny16: { name: 'Sunny 16', price: 1000 },
+    dof: { name: 'Depth of Field', price: 1000 },
+    action: { name: 'Action', price: 1000 },
+    brighter: { name: 'Brighter vs Darker', price: 1000 },
+    lowlight: { name: 'Low Light', price: 1000 },
+    nighttime: { name: 'Nighttime', price: 1000 },
+    strobedigital: { name: 'Strobe Digital', price: 1000 },
+    strobefilm: { name: 'Strobe Film', price: 1000 },
     set: { name: 'Full set', price: 4500 }
   };
 
