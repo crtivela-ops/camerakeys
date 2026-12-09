@@ -20,13 +20,16 @@
   <meta name="twitter:description" content="Camera Keys makes 3D-printed keychain flashcards for learning manual exposure — aperture, shutter speed, and ISO — for photo students and hobbyists.">
   <meta name="twitter:image" content="https://camerakeys.com/assets/og-image.png">
   <link rel="canonical" href="https://camerakeys.com/">
-  <meta name="theme-color" content="#111111">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261204g">
+  <link rel="stylesheet" href="css/styles.css?v=20261209b">
   <style>
-    .rotator { position: relative; width: min(560px, 92vw); aspect-ratio: 5 / 4; margin: 8px auto 28px; border-radius: 8px; overflow: hidden; background: #1c1c1c; }
-    .rotator img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; opacity: 0; transition: opacity 1s ease; }
+    .rotator { position: relative; width: min(1100px, calc(100% - 40px)); aspect-ratio: 21 / 9; margin: 8px auto 28px; border-radius: 8px; overflow: hidden; background: #ffffff; }
+    .rotator picture { position: absolute; inset: 0; }
+    .rotator img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; max-width: none; object-fit: contain; object-position: center; opacity: 0; transition: opacity 1s ease; }
     .rotator img.is-active { opacity: 1; }
+    @media (max-width: 600px) { .rotator { aspect-ratio: 3 / 2; margin-bottom: 20px; } }
+    @media (prefers-reduced-motion: reduce) { .rotator img { transition: none; } }
   </style>
 </head>
 <body>
@@ -71,9 +74,14 @@
 
   <main id="main">
     <div class="rotator" aria-label="Camera Keys keychain cards">
-      <picture><source srcset="assets/products/sunny-16-photo.webp" type="image/webp"><img class="is-active" src="assets/products/sunny-16-photo.jpg" width="1120" height="896" alt="Photo of the Sunny 16 keychain: a white 3D-printed card with raised yellow lettering, weather icons and an f-stop scale, on a silver clasp, held in a hand."></picture>
-      <picture><source srcset="assets/products/depth-of-field-photo.webp" type="image/webp"><img src="assets/products/depth-of-field-photo.jpg" width="1120" height="896" alt="Photo of the Depth of Field keychain: a white 3D-printed card with raised red lettering, aperture icons from f/2.8 to f/16, on a silver clasp, held in a hand." loading="lazy"></picture>
-      <picture><source srcset="assets/products/action-photo.webp" type="image/webp"><img src="assets/products/action-photo.jpg" width="1120" height="896" alt="Photo of the Action keychain: a white 3D-printed card with raised blue lettering and a shutter speed scale from 1/2 to 1/500, on a silver clasp, held in a hand." loading="lazy"></picture>
+      <picture><source srcset="assets/products/renders/sunny-16.webp" type="image/webp"><img class="is-active" src="assets/products/renders/sunny-16.jpg" width="1200" height="776" alt="Sunny 16 keychain card: white card with yellow text, weather icons for f/16, f/11, f/8 and f/5.6, and the rule shutter equals 1/ISO."></picture>
+      <picture><source srcset="assets/products/renders/brighter-vs-darker-v2.webp" type="image/webp"><img src="assets/products/renders/brighter-vs-darker-v2.jpg" width="1200" height="776" alt="Brighter vs Darker keychain card: light blue card with black text and DARKER, and a white BRIGHTER, plus aperture, ISO and shutter scales." loading="lazy"></picture>
+      <picture><source srcset="assets/products/renders/low-light.webp" type="image/webp"><img src="assets/products/renders/low-light.jpg" width="1200" height="776" alt="Low Light keychain card: black card with yellow text for handheld shooting, with a NOISE gradient word and an ISO scale from 800 to 12800." loading="lazy"></picture>
+      <picture><source srcset="assets/products/renders/depth-of-field.webp" type="image/webp"><img src="assets/products/renders/depth-of-field.jpg" width="1200" height="776" alt="Depth of Field keychain card: blue card with white text, aperture icons from f/2.8 to f/16, and shallow more blur versus deep in focus." loading="lazy"></picture>
+      <picture><source srcset="assets/products/renders/action.webp" type="image/webp"><img src="assets/products/renders/action.jpg" width="1200" height="776" alt="Action keychain card: white card with blue text, a blur-to-sharp motion scale and shutter speeds from 1/2 to 1/500." loading="lazy"></picture>
+      <picture><source srcset="assets/products/renders/nighttime.webp" type="image/webp"><img src="assets/products/renders/nighttime.jpg" width="1200" height="776" alt="Nighttime keychain card: black card with yellow text, a white moon, tripod icon, ISO 100, f/11 and exposure times from 1 to 30 seconds." loading="lazy"></picture>
+      <picture><source srcset="assets/products/renders/strobe-digital.webp" type="image/webp"><img src="assets/products/renders/strobe-digital.jpg" width="1200" height="776" alt="Strobe Digital keychain card: light slate card with red text and a black DIGITAL, shutter 1/200, ISO 200, with an f/2.8 to f/22 scale." loading="lazy"></picture>
+      <picture><source srcset="assets/products/renders/strobe-film.webp" type="image/webp"><img src="assets/products/renders/strobe-film.jpg" width="1200" height="776" alt="Strobe Film keychain card: yellow card with red text and a white FILM, shutter 1/60, ASA 100, with an f/2.8 to f/16 scale." loading="lazy"></picture>
     </div>
 
     <p class="lede wrap">Fun key chains for photo students, hobbyists, and professionals alike.</p>
