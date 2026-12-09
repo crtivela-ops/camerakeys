@@ -18,7 +18,7 @@
   var STORAGE_KEY = 'camerakeys-cart';
   var MAX_QTY = 10;
   var CATALOG = {
-    sunny16: { name: 'Sunny 16', price: 1000 },
+    sunny16: { name: 'Sunny 16', price: 499 },
     dof: { name: 'Depth of Field', price: 1000 },
     action: { name: 'Action', price: 1000 },
     brighter: { name: 'Brighter vs Darker', price: 1000 },

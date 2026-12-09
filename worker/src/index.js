@@ -9,7 +9,7 @@
  */
 
 const CATALOG = {
-  sunny16: { name: 'Sunny 16', unit_amount: 1000, priceEnv: 'STRIPE_PRICE_SUNNY16' },
+  sunny16: { name: 'Sunny 16', unit_amount: 499, priceEnv: 'STRIPE_PRICE_SUNNY16' },
   dof: { name: 'Depth of Field', unit_amount: 1000, priceEnv: 'STRIPE_PRICE_DOF' },
   action: { name: 'Action', unit_amount: 1000, priceEnv: 'STRIPE_PRICE_ACTION' },
   brighter: { name: 'Brighter vs Darker', unit_amount: 1000, priceEnv: 'STRIPE_PRICE_BRIGHTER' },
