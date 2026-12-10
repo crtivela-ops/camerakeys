@@ -145,3 +145,20 @@ python3 -m http.server 8080
 ```
 
 Then open [http://127.0.0.1:8080/](http://127.0.0.1:8080/).
+
+## SEO files
+
+- `sitemap.xml` lists the public page (the home page). `thanks.html` is `noindex` and is left out on purpose.
+- `robots.txt` allows all crawlers and points to the sitemap.
+- Structured data (JSON-LD: Organization, WebSite, ItemList of the 8 Products at $6.99 USD) is in the `<head>` of `index.html`. If a card's name, copy, image or price changes, update the JSON-LD to match.
+
+## Google Analytics (off until an ID is set)
+
+`js/analytics.js` is loaded by `index.html` and `thanks.html`, but it does nothing until a real ID is set. No request goes to Google while the placeholder is in place.
+
+To turn it on:
+1. Create or open the GA4 property and copy its web-stream Measurement ID (format `G-XXXXXXXXXX`). A Google Tag Manager container ID (format `GTM-XXXXXXX`) also works.
+2. In `js/analytics.js`, replace the placeholder `PASTE_GA4_OR_GTM_ID_HERE` in the line marked `SET THE GOOGLE ANALYTICS ID HERE`.
+3. Commit and push to `main`.
+
+The loader only injects Google's script when the ID matches `/^G-[A-Z0-9]+$/` or `/^GTM-[A-Z0-9]+$/`. The placeholder fails both patterns.
