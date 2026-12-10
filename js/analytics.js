@@ -1,5 +1,5 @@
 /*
-  Google Analytics (GA4) / Google Tag Manager — INERT until a real ID is set.
+  Google Analytics (GA4) / Google Tag Manager — enabled with the Camera Keys GA4 ID.
 
   HOW TO ENABLE
   1. Get the Measurement ID from the GA4 property (Admin > Data streams > web),
@@ -17,7 +17,7 @@
   'use strict';
 
   // ===== SET THE GOOGLE ANALYTICS ID HERE =====
-  var CAMKEYS_ANALYTICS_ID = 'PASTE_GA4_OR_GTM_ID_HERE';
+  var CAMKEYS_ANALYTICS_ID = 'G-SGRPM30CMS';
   // ===========================================
 
   var id = String(CAMKEYS_ANALYTICS_ID || '').trim();
