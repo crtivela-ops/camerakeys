@@ -273,3 +273,16 @@ test('all eight cards are in the catalog at $6.99 and build eight inline line it
     ['Sunny 16', 'Depth of Field', 'Action', 'Brighter vs Darker', 'Low Light', 'Nighttime', 'Strobe Digital', 'Strobe Film']
   );
 });
+
+test('five Fun Keychains are in the catalog at $3.99 and build inline line items', () => {
+  const ids = ['aura', 'kodak400', 'ivapa', 'hediboy', 'darkroom'];
+  for (const id of ids) {
+    assert.equal(__test.CATALOG[id].unit_amount, 399, id);
+  }
+  const items = __test.parseItems({ items: ids.map((id) => ({ id, qty: 1 })) });
+  const lines = __test.lineItemsFor(items, {});
+  assert.deepEqual(
+    lines.map((l) => l.price_data.product_data.name),
+    ['aura', 'Kodak 400', 'i \u2764\ufe0f vapa', 'HEDIBOY', 'darkroom']
+  );
+});

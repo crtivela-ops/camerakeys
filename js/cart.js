@@ -26,7 +26,12 @@
     nighttime: { name: 'Nighttime', price: 699 },
     strobedigital: { name: 'Strobe Digital', price: 699 },
     strobefilm: { name: 'Strobe Film', price: 699 },
-    set: { name: 'Full set', price: 4500 }
+    set: { name: 'Full set', price: 4500 },
+    aura: { name: 'aura', price: 399 },
+    kodak400: { name: 'Kodak 400', price: 399 },
+    ivapa: { name: 'i ❤️ vapa', price: 399 },
+    hediboy: { name: 'HEDIBOY', price: 399 },
+    darkroom: { name: 'darkroom', price: 399 }
   };
 
   function resolveWorkerUrl() {

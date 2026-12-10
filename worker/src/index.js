@@ -18,6 +18,12 @@ const CATALOG = {
   strobedigital: { name: 'Strobe Digital', unit_amount: 699, priceEnv: 'STRIPE_PRICE_STROBEDIGITAL' },
   strobefilm: { name: 'Strobe Film', unit_amount: 699, priceEnv: 'STRIPE_PRICE_STROBEFILM' },
   set: { name: 'Full set', unit_amount: 4500, priceEnv: 'STRIPE_PRICE_SET' },
+  // Fun Keychains, $3.99 each. Priced inline like the cards; no Stripe Price IDs needed.
+  aura: { name: 'aura', unit_amount: 399, priceEnv: 'STRIPE_PRICE_AURA' },
+  kodak400: { name: 'Kodak 400', unit_amount: 399, priceEnv: 'STRIPE_PRICE_KODAK400' },
+  ivapa: { name: 'i ❤️ vapa', unit_amount: 399, priceEnv: 'STRIPE_PRICE_IVAPA' },
+  hediboy: { name: 'HEDIBOY', unit_amount: 399, priceEnv: 'STRIPE_PRICE_HEDIBOY' },
+  darkroom: { name: 'darkroom', unit_amount: 399, priceEnv: 'STRIPE_PRICE_DARKROOM' },
 };
 
 const MAX_QTY = 10;
