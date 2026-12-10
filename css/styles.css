@@ -549,3 +549,23 @@ button.cart-item-remove,
     letter-spacing: 0.02em;
   }
 }
+
+/* Footer links and policy pages */
+footer .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 26px; }
+footer .footer-links a { font-size: 0.95rem; letter-spacing: 0.03em; }
+footer .footer-address { margin-top: 18px; color: var(--muted); }
+footer a.plain { text-transform: none; font-size: inherit; font-weight: 400; text-decoration: underline; }
+footer .copy { color: var(--muted); }
+.hero h1 a { color: var(--ink); text-decoration: none; }
+.hero h1 a:hover { color: var(--ink); text-decoration: none; }
+.policy { max-width: 760px; margin: 24px auto 40px; font-size: 1.05rem; }
+.policy h2 { margin-bottom: 18px; }
+.policy h3 { font-size: 1.05rem; margin: 28px 0 8px; letter-spacing: 0.03em; }
+.policy p, .policy ul, .policy ol { margin-bottom: 12px; }
+.policy ul, .policy ol { padding-left: 1.4rem; }
+.policy li { margin-bottom: 6px; }
+.policy .updated { color: var(--muted); font-size: 0.95rem; }
+@media (max-width: 600px) {
+  footer .footer-links { gap: 6px 18px; }
+  footer .footer-links a { font-size: 0.85rem; }
+}
