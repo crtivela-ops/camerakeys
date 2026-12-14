@@ -24,7 +24,7 @@
   <link rel="canonical" href="https://camerakeys.com/">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261213a">
+  <link rel="stylesheet" href="css/styles.css?v=20261213b">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -437,6 +437,132 @@
       </div>
     </section>
 
+    <section id="picker">
+      <div class="wrap">
+        <h2>What are you shooting?</h2>
+        <fieldset class="picker-options">
+          <legend class="sr-only">Pick what you are shooting</legend>
+          <label class="pick"><input type="radio" name="shoot" value="sunny"><span>Sunny day</span></label>
+          <label class="pick"><input type="radio" name="shoot" value="lowlight"><span>Indoors / low light</span></label>
+          <label class="pick"><input type="radio" name="shoot" value="night"><span>Night</span></label>
+          <label class="pick"><input type="radio" name="shoot" value="action"><span>Sports / action</span></label>
+          <label class="pick"><input type="radio" name="shoot" value="portrait"><span>Portraits / blurry background</span></label>
+          <label class="pick"><input type="radio" name="shoot" value="flash"><span>Flash / studio strobe</span></label>
+          <label class="pick"><input type="radio" name="shoot" value="fix"><span>Shot too dark or too bright</span></label>
+        </fieldset>
+        <div class="picker-result" aria-live="polite">
+          <p class="picker-hint">Pick a situation and we will suggest a card.</p>
+        <div class="pick-panel" data-for="sunny" hidden>
+          <p class="pick-lead">We suggest this card:</p>
+          <ul class="pick-cards">
+            <li>
+              <a class="pick-thumb" href="/products/sunny-16/" aria-label="View Sunny 16"><picture><source srcset="assets/products/renders/sunny-16.webp" type="image/webp"><img src="assets/products/renders/sunny-16.jpg" width="1200" height="776" alt="Sunny 16 keychain card" loading="lazy"></picture></a>
+              <div class="pick-body">
+                <h3><a href="/products/sunny-16/">Sunny 16</a></h3>
+                <p class="pick-why">Bright sun: the sunny-16 rule sets f/16 and a shutter of 1/ISO.</p>
+                <p class="price"><span class="amount">$6.99</span></p>
+                <button type="button" class="buy add-to-cart" data-id="sunny16" aria-label="Add Sunny 16 to cart">Add to cart</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="pick-panel" data-for="lowlight" hidden>
+          <p class="pick-lead">We suggest this card:</p>
+          <ul class="pick-cards">
+            <li>
+              <a class="pick-thumb" href="/products/low-light/" aria-label="View Low Light"><picture><source srcset="assets/products/renders/low-light.webp" type="image/webp"><img src="assets/products/renders/low-light.jpg" width="1200" height="776" alt="Low Light keychain card" loading="lazy"></picture></a>
+              <div class="pick-body">
+                <h3><a href="/products/low-light/">Low Light</a></h3>
+                <p class="pick-why">Handheld in dim conditions, no flash: shutter 1/100, f/2.8, ISO from 800 to 12800.</p>
+                <p class="price"><span class="amount">$6.99</span></p>
+                <button type="button" class="buy add-to-cart" data-id="lowlight" aria-label="Add Low Light to cart">Add to cart</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="pick-panel" data-for="night" hidden>
+          <p class="pick-lead">We suggest this card:</p>
+          <ul class="pick-cards">
+            <li>
+              <a class="pick-thumb" href="/products/nighttime/" aria-label="View Nighttime"><picture><source srcset="assets/products/renders/nighttime.webp" type="image/webp"><img src="assets/products/renders/nighttime.jpg" width="1200" height="776" alt="Nighttime keychain card" loading="lazy"></picture></a>
+              <div class="pick-body">
+                <h3><a href="/products/nighttime/">Nighttime</a></h3>
+                <p class="pick-why">On a tripod: ISO 100, f/11, exposures from 1 to 30 seconds. Set it and forget it.</p>
+                <p class="price"><span class="amount">$6.99</span></p>
+                <button type="button" class="buy add-to-cart" data-id="nighttime" aria-label="Add Nighttime to cart">Add to cart</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="pick-panel" data-for="action" hidden>
+          <p class="pick-lead">We suggest this card:</p>
+          <ul class="pick-cards">
+            <li>
+              <a class="pick-thumb" href="/products/action/" aria-label="View Action"><picture><source srcset="assets/products/renders/action.webp" type="image/webp"><img src="assets/products/renders/action.jpg" width="1200" height="776" alt="Action keychain card" loading="lazy"></picture></a>
+              <div class="pick-body">
+                <h3><a href="/products/action/">Action</a></h3>
+                <p class="pick-why">Pick the shutter speed, from 1/2 for blur to 1/500 to freeze the action.</p>
+                <p class="price"><span class="amount">$6.99</span></p>
+                <button type="button" class="buy add-to-cart" data-id="action" aria-label="Add Action to cart">Add to cart</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="pick-panel" data-for="portrait" hidden>
+          <p class="pick-lead">We suggest this card:</p>
+          <ul class="pick-cards">
+            <li>
+              <a class="pick-thumb" href="/products/depth-of-field/" aria-label="View Depth of Field"><picture><source srcset="assets/products/renders/depth-of-field.webp" type="image/webp"><img src="assets/products/renders/depth-of-field.jpg" width="1200" height="776" alt="Depth of Field keychain card" loading="lazy"></picture></a>
+              <div class="pick-body">
+                <h3><a href="/products/depth-of-field/">Depth of Field</a></h3>
+                <p class="pick-why">Open the aperture to f/2.8 for a shallow field with more blur, or stop down to f/16 for deep focus.</p>
+                <p class="price"><span class="amount">$6.99</span></p>
+                <button type="button" class="buy add-to-cart" data-id="dof" aria-label="Add Depth of Field to cart">Add to cart</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="pick-panel" data-for="flash" hidden>
+          <p class="pick-lead">We suggest these cards:</p>
+          <ul class="pick-cards">
+            <li>
+              <a class="pick-thumb" href="/products/strobe-digital/" aria-label="View Strobe Digital"><picture><source srcset="assets/products/renders/strobe-digital.webp" type="image/webp"><img src="assets/products/renders/strobe-digital.jpg" width="1200" height="776" alt="Strobe Digital keychain card" loading="lazy"></picture></a>
+              <div class="pick-body">
+                <h3><a href="/products/strobe-digital/">Strobe Digital</a></h3>
+                <p class="pick-why">Shooting digital: shutter 1/200, ISO 200, f/2.8 to f/22.</p>
+                <p class="price"><span class="amount">$6.99</span></p>
+                <button type="button" class="buy add-to-cart" data-id="strobedigital" aria-label="Add Strobe Digital to cart">Add to cart</button>
+              </div>
+            </li>
+            <li>
+              <a class="pick-thumb" href="/products/strobe-film/" aria-label="View Strobe Film"><picture><source srcset="assets/products/renders/strobe-film.webp" type="image/webp"><img src="assets/products/renders/strobe-film.jpg" width="1200" height="776" alt="Strobe Film keychain card" loading="lazy"></picture></a>
+              <div class="pick-body">
+                <h3><a href="/products/strobe-film/">Strobe Film</a></h3>
+                <p class="pick-why">Shooting film: shutter 1/60, ASA 100, f/2.8 to f/16, with a light meter.</p>
+                <p class="price"><span class="amount">$6.99</span></p>
+                <button type="button" class="buy add-to-cart" data-id="strobefilm" aria-label="Add Strobe Film to cart">Add to cart</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="pick-panel" data-for="fix" hidden>
+          <p class="pick-lead">We suggest this card:</p>
+          <ul class="pick-cards">
+            <li>
+              <a class="pick-thumb" href="/products/brighter-vs-darker/" aria-label="View Brighter vs Darker"><picture><source srcset="assets/products/renders/brighter-vs-darker-v2.webp" type="image/webp"><img src="assets/products/renders/brighter-vs-darker-v2.jpg" width="1200" height="776" alt="Brighter vs Darker keychain card" loading="lazy"></picture></a>
+              <div class="pick-body">
+                <h3><a href="/products/brighter-vs-darker/">Brighter vs Darker</a></h3>
+                <p class="pick-why">A fix-it card: see which way to push aperture, ISO or shutter to land where you want.</p>
+                <p class="price"><span class="amount">$6.99</span></p>
+                <button type="button" class="buy add-to-cart" data-id="brighter" aria-label="Add Brighter vs Darker to cart">Add to cart</button>
+              </div>
+            </li>
+          </ul>
+        </div>
+        </div>
+      </div>
+    </section>
+
     <section id="cards">
       <div class="wrap">
 
@@ -656,6 +782,7 @@
     })();
   </script>
   <script src="js/cart.js?v=20261211a"></script>
+  <script src="js/picker.js?v=20261213a"></script>
   <script src="js/analytics.js"></script>
 </body>
 </html>
