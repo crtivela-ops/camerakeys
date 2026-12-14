@@ -625,3 +625,23 @@ footer .copy { color: var(--muted); }
   .product-page h1 { font-size: 1.6rem; }
 }
 .product-page-fun h1 { text-transform: none; }
+
+/* "On it" chips on product pages: what is printed on the card */
+.chips { margin-top: 20px; width: 100%; }
+.chips-title { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.chip-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 10px; }
+.chip-label { min-width: 5.5rem; color: var(--muted); font-size: 0.85rem; }
+.chip-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.chip-list li {
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.9rem;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  .chip-label { min-width: 100%; }
+}
