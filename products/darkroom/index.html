@@ -24,7 +24,7 @@
   <link rel="canonical" href="https://camerakeys.com/products/darkroom/">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/css/styles.css?v=20261213b">
+  <link rel="stylesheet" href="/css/styles.css?v=20261214a">
   <script type="application/ld+json">
     {
     "@context": "https://schema.org",
@@ -80,6 +80,32 @@
     }
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://camerakeys.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Fun Keychains",
+        "item": "https://camerakeys.com/#fun"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "darkroom",
+        "item": "https://camerakeys.com/products/darkroom/"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -103,7 +129,13 @@
 
   <main id="main">
     <div class="wrap">
-      <p class="crumb"><a href="/">&larr; Back to all keychains</a></p>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/#fun">Fun Keychains</a></li>
+          <li aria-current="page">darkroom</li>
+        </ol>
+      </nav>
       <article class="product-page product-page-fun">
         <figure class="product-shot">
           <picture><source srcset="/assets/products/renders/fun-darkroom.webp" type="image/webp"><img src="/assets/products/renders/fun-darkroom.jpg" width="1200" height="776" alt="Black 3D-printed keychain with red raised lettering that spells darkroom, on a swivel clasp."></picture>
@@ -116,6 +148,26 @@
           <p class="product-note">$4.99 flat-rate <a href="/shipping/">US shipping</a> &middot; <a href="/returns/">30-day returns</a></p>
         </div>
       </article>
+      <section class="related" aria-labelledby="related-title">
+        <h2 id="related-title">Pairs with</h2>
+        <ul class="related-grid">
+          <li>
+            <a class="related-shot" href="/products/kodak-400/" aria-label="View Kodak 400"><picture><source srcset="/assets/products/renders/fun-kodak-400.webp" type="image/webp"><img src="/assets/products/renders/fun-kodak-400.jpg" width="1200" height="776" alt="Kodak 400 keychain" loading="lazy"></picture></a>
+            <h3><a href="/products/kodak-400/">Kodak 400</a></h3>
+            <p class="price"><span class="amount">$3.99</span></p>
+          </li>
+          <li>
+            <a class="related-shot" href="/products/hediboy/" aria-label="View HEDIBOY"><picture><source srcset="/assets/products/renders/fun-hediboy.webp" type="image/webp"><img src="/assets/products/renders/fun-hediboy.jpg" width="1200" height="776" alt="HEDIBOY keychain" loading="lazy"></picture></a>
+            <h3><a href="/products/hediboy/">HEDIBOY</a></h3>
+            <p class="price"><span class="amount">$3.99</span></p>
+          </li>
+          <li>
+            <a class="related-shot" href="/products/nighttime/" aria-label="View Nighttime"><picture><source srcset="/assets/products/renders/nighttime.webp" type="image/webp"><img src="/assets/products/renders/nighttime.jpg" width="1200" height="776" alt="Nighttime keychain" loading="lazy"></picture></a>
+            <h3><a href="/products/nighttime/">Nighttime</a></h3>
+            <p class="price"><span class="amount">$6.99</span></p>
+          </li>
+        </ul>
+      </section>
     </div>
   </main>
 

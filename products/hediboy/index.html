@@ -24,7 +24,7 @@
   <link rel="canonical" href="https://camerakeys.com/products/hediboy/">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/css/styles.css?v=20261213b">
+  <link rel="stylesheet" href="/css/styles.css?v=20261214a">
   <script type="application/ld+json">
     {
     "@context": "https://schema.org",
@@ -80,6 +80,32 @@
     }
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://camerakeys.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Fun Keychains",
+        "item": "https://camerakeys.com/#fun"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "HEDIBOY",
+        "item": "https://camerakeys.com/products/hediboy/"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -103,7 +129,13 @@
 
   <main id="main">
     <div class="wrap">
-      <p class="crumb"><a href="/">&larr; Back to all keychains</a></p>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><a href="/#fun">Fun Keychains</a></li>
+          <li aria-current="page">HEDIBOY</li>
+        </ol>
+      </nav>
       <article class="product-page product-page-fun">
         <figure class="product-shot">
           <picture><source srcset="/assets/products/renders/fun-hediboy.webp" type="image/webp"><img src="/assets/products/renders/fun-hediboy.jpg" width="1200" height="776" alt="White 3D-printed keychain with black raised capital letters that spell HEDIBOY, on a swivel clasp."></picture>
@@ -116,6 +148,26 @@
           <p class="product-note">$4.99 flat-rate <a href="/shipping/">US shipping</a> &middot; <a href="/returns/">30-day returns</a></p>
         </div>
       </article>
+      <section class="related" aria-labelledby="related-title">
+        <h2 id="related-title">Pairs with</h2>
+        <ul class="related-grid">
+          <li>
+            <a class="related-shot" href="/products/i-love-vapa/" aria-label="View i ❤️ vapa"><picture><source srcset="/assets/products/renders/fun-i-love-vapa.webp" type="image/webp"><img src="/assets/products/renders/fun-i-love-vapa.jpg" width="1200" height="776" alt="i ❤️ vapa keychain" loading="lazy"></picture></a>
+            <h3><a href="/products/i-love-vapa/">i ❤️ vapa</a></h3>
+            <p class="price"><span class="amount">$3.99</span></p>
+          </li>
+          <li>
+            <a class="related-shot" href="/products/darkroom/" aria-label="View darkroom"><picture><source srcset="/assets/products/renders/fun-darkroom.webp" type="image/webp"><img src="/assets/products/renders/fun-darkroom.jpg" width="1200" height="776" alt="darkroom keychain" loading="lazy"></picture></a>
+            <h3><a href="/products/darkroom/">darkroom</a></h3>
+            <p class="price"><span class="amount">$3.99</span></p>
+          </li>
+          <li>
+            <a class="related-shot" href="/products/action/" aria-label="View Action"><picture><source srcset="/assets/products/renders/action.webp" type="image/webp"><img src="/assets/products/renders/action.jpg" width="1200" height="776" alt="Action keychain" loading="lazy"></picture></a>
+            <h3><a href="/products/action/">Action</a></h3>
+            <p class="price"><span class="amount">$6.99</span></p>
+          </li>
+        </ul>
+      </section>
     </div>
   </main>
 
