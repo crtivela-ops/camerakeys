@@ -102,7 +102,7 @@ Checkout is Stripe Payment Links. The site is static, so this needs no server, n
 The live site still uses those Payment Links until a Cloudflare Worker URL is set in `js/cart.js` (`WORKER_URL`). When that constant is empty, the cart stays hidden and the Buy buttons are unchanged. When it is set, the cart becomes the buy path (add to cart, quantity, a single Stripe Checkout for the whole cart). The Worker code and setup steps are in `worker/`. Never put a Stripe secret key in this repo. Use the Worker's free `*.workers.dev` URL; do not point `camerakeys.com` itself at the Worker, or it will replace the GitHub Pages site.
 
 
-All six product URLs, plus an optional “Buy a set” URL, are listed in one config comment at the top of `index.html`. Until those IDs are pasted in, each Buy button is a muted “Coming soon” control that points at `#pricing`, so visitors are not sent to a broken `buy.stripe.com` URL. Each token such as `REPLACE_WITH_FSTOP_LINK` is still in the config comment (and in the button TODO) so one find-and-replace can restore the real link and the “Buy” label later.
+All six product URLs, plus an optional “Buy a set” URL, are listed in one config comment at the top of `index.html`. Until those IDs are pasted in, each Buy button is a muted “Coming soon” control that points at `#pricing`, so visitors are not sent to a broken Stripe Payment Link URL. Each token such as `REPLACE_WITH_FSTOP_LINK` is still in the config comment (and in the button TODO) so one find-and-replace can restore the real link and the “Buy” label later.
 
 ### How to add the real links
 
@@ -110,7 +110,7 @@ All six product URLs, plus an optional “Buy a set” URL, are listed in one co
 2. Click **New** (or **Create payment link**).
 3. Add a product. Name it to match the card (for example, F-STOP), set the price you want to charge, and optionally upload a photo.
 4. Turn on **Collect customers’ shipping addresses** (under the payment link’s customer or shipping options). You can also add shipping rates there. This matters because the keychains are physical goods.
-5. Create the link. Stripe gives you a public URL of the form `https://buy.stripe.com/……`.
+5. Create the link. Stripe gives you a public Stripe Payment Link URL.
 6. In `index.html`, find the token for that card (for example `REPLACE_WITH_FSTOP_LINK`) and replace it with the ID from the end of the Stripe URL. Change that card’s button from `class="buy coming-soon"` / `href="#pricing"` / “Coming soon” back to `class="buy"` / the Payment Link URL / “Buy”.
 7. Repeat for each of the six cards.
 8. Optionally create a seventh Payment Link for a full set of six cards and replace `REPLACE_WITH_SET_LINK`. The set button is in the Pricing section.
