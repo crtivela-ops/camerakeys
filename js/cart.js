@@ -3,11 +3,11 @@
  *
  * WORKER_URL: the Cloudflare Worker's free workers.dev address
  * (https://camerakeys-checkout.<subdomain>.workers.dev). Never camerakeys.com.
- * While it is empty, the Stripe Payment Link buttons stay and the cart is hidden.
+ * While it is empty, the cart is hidden.
  *
- * CART_LIVE: true = the cart is on for everyone, and Payment Link buttons hide.
- * Open camerakeys.com/?cart=off (remembered for that browser tab) to show the
- * Payment Link buttons again. ?cart=on clears that and brings the cart back.
+ * CART_LIVE: true = the cart is on for everyone.
+ * The old Stripe Payment Link buttons have been removed. ?cart=off no longer
+ * turns the cart off (it used to reveal those buttons); the cart always stays on.
  */
 (function () {
   'use strict';
@@ -50,14 +50,9 @@
   function cartAllowed() {
     try {
       var flag = new URLSearchParams(location.search).get('cart');
-      if (flag === 'off') {
-        sessionStorage.setItem('camerakeys-cart-off', '1');
-        sessionStorage.removeItem('camerakeys-cart-test');
-      } else if (flag === 'on' || flag === 'test') {
-        sessionStorage.removeItem('camerakeys-cart-off');
-        if (flag === 'test') sessionStorage.setItem('camerakeys-cart-test', '1');
-      }
-      if (sessionStorage.getItem('camerakeys-cart-off') === '1') return false;
+      // ?cart=off is ignored: the Payment Link buttons it used to show are gone.
+      sessionStorage.removeItem('camerakeys-cart-off');
+      if (flag === 'test') sessionStorage.setItem('camerakeys-cart-test', '1');
     } catch (e) {}
     if (CART_LIVE) return true;
     try {

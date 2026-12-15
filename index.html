@@ -417,26 +417,6 @@
   </script>
 </head>
 <body>
-  <!--
-    =====================================================================
-    STRIPE PAYMENT LINKS
-    Live links (Stripe Payment Links). Do not add Stripe.js or API keys.
-    These buttons stay in use until WORKER_URL is set in js/cart.js.
-
-    Depth of Field:  https://buy.stripe.com/28EfZhgEOeY8cEe3Pw0Ba01
-    Sunny 16:        https://buy.stripe.com/cNi00j1JUaHSdIiadU0Ba02
-    Action:          https://buy.stripe.com/4gM14nagqcQ0aw6bhY0Ba04
-    Full set:        https://buy.stripe.com/dRmdR91JU3fqbAa85M0Ba05
-
-    Sandbox Payment Links for the five new cards (test mode). Kept in Stripe
-    but no longer used on the page: all eight cards go through the Worker cart.
-    Brighter vs Darker: https://buy.stripe.com/test_7sY8wQdsveUectl7qH7wA00
-    Low Light:          https://buy.stripe.com/test_aFa6oI0FJ3bwfFxh1h7wA01
-    Nighttime:          https://buy.stripe.com/test_4gMdRa4VZeUe8d5aCT7wA02
-    Strobe Digital:     https://buy.stripe.com/test_cNi3cwdsveUe1OHeT97wA03
-    Strobe Film:        https://buy.stripe.com/test_6oU14ofAD3bw3WPbGX7wA04
-    =====================================================================
-  -->
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="hero">
@@ -650,7 +630,6 @@
             <p class="caption">Street photographers live by it. No meter, no guesswork — just set it and shoot.</p>
             <p class="desc">The sunny-16 rule: in bright sun, set the aperture to f/16 and the shutter to 1/ISO, then open up as the light falls, toward overcast.</p>
             <p class="price"><span class="amount">$6.99</span></p>
-            <a class="buy buy-link" href="https://buy.stripe.com/cNi00j1JUaHSdIiadU0Ba02" aria-label="Buy Sunny 16 for $6.99">Buy</a>
             <button type="button" class="buy add-to-cart" data-id="sunny16" aria-label="Add Sunny 16 to cart">Add to cart</button>
           </li>
 
@@ -690,7 +669,6 @@
             <p class="caption">Control what's sharp and what's soft. Open the aperture for that soft, out-of-focus background blur in portraits, or stop all the way down for edge-to-edge sharpness in landscapes.</p>
             <p class="desc">How aperture shapes focus: a wide opening such as f/2.8 gives a shallow field with more blur; a smaller opening such as f/16 keeps more of the scene sharp.</p>
             <p class="price"><span class="amount">$6.99</span></p>
-            <a class="buy buy-link" href="https://buy.stripe.com/28EfZhgEOeY8cEe3Pw0Ba01" aria-label="Buy Depth of Field for $6.99">Buy</a>
             <button type="button" class="buy add-to-cart" data-id="dof" aria-label="Add Depth of Field to cart">Add to cart</button>
           </li>
 
@@ -702,7 +680,6 @@
             <p class="caption">Creative motion through shutter speed. Slow it down for silky blur, freeze it for crisp detail — the card maps the range so you pick the look you want.</p>
             <p class="desc">Shutter speed and motion: slower speeds such as 1/2 second smear movement; faster speeds such as 1/500 freeze it sharp.</p>
             <p class="price"><span class="amount">$6.99</span></p>
-            <a class="buy buy-link" href="https://buy.stripe.com/4gM14nagqcQ0aw6bhY0Ba04" aria-label="Buy Action for $6.99">Buy</a>
             <button type="button" class="buy add-to-cart" data-id="action" aria-label="Add Action to cart">Add to cart</button>
           </li>
 
@@ -844,7 +821,7 @@
     </div>
   </aside>
 
-  <script src="js/cart.js?v=20261211a"></script>
+  <script src="js/cart.js?v=20261215a"></script>
   <script src="js/hero.js?v=20261214a"></script>
   <script src="js/picker.js?v=20261213a"></script>
   <script src="js/analytics.js"></script>
