@@ -784,3 +784,45 @@ footer .copy { color: var(--muted); }
 .related-grid h3 a { color: var(--ink); }
 .related-grid h3 a:hover { color: var(--accent); }
 .related-grid .price { margin-top: 4px; font-weight: 700; }
+
+/* ---- "Coming Soon" mode (switch: COMING_SOON in js/site-config.js) ---- */
+/* Grayed-out, unclickable "Coming Soon" pill in place of Add to cart. */
+html.coming-soon .add-to-cart,
+html.coming-soon .add-to-cart:hover,
+html.coming-soon .add-to-cart:disabled {
+  background: #d9d9d9;
+  color: #555555;
+  border: 1px solid #c4c4c4;
+  border-radius: 999px;
+  cursor: not-allowed;
+  pointer-events: none;
+  transform: none;
+  box-shadow: none;
+  opacity: 1;
+}
+html.coming-soon .cart-checkout,
+html.coming-soon .cart-checkout:hover {
+  background: #d9d9d9;
+  color: #555555;
+  cursor: not-allowed;
+  pointer-events: none;
+  transform: none;
+}
+/* Semi-transparent dark overlay with bold white "Coming Soon" over the hero. */
+.coming-soon-overlay { display: none; }
+html.coming-soon .coming-soon-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: clamp(2rem, 7vw, 4.5rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-align: center;
+  pointer-events: none;
+}

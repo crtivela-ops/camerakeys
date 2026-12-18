@@ -81,8 +81,11 @@
   var errorEl = document.querySelector('.cart-error');
   var checkoutBtn = document.querySelector('.cart-checkout');
 
+  function comingSoon() { return window.CK_COMING_SOON === true; }
+
   document.querySelectorAll('.add-to-cart').forEach(function (btn) {
     btn.addEventListener('click', function () {
+      if (comingSoon()) return;
       addItem(btn.getAttribute('data-id'));
       openCart();
     });
@@ -196,7 +199,7 @@
       toggle.setAttribute('aria-label', label);
     }
     if (subtotalEl) subtotalEl.textContent = formatMoney(subtotalCents());
-    if (checkoutBtn) checkoutBtn.disabled = totalCount === 0;
+    if (checkoutBtn) checkoutBtn.disabled = comingSoon() || totalCount === 0;
     if (emptyEl) emptyEl.hidden = totalCount !== 0;
     if (itemsEl) {
       itemsEl.hidden = totalCount === 0;
@@ -251,6 +254,11 @@
   }
 
   function checkout() {
+    if (comingSoon()) {
+      if (checkoutBtn) { checkoutBtn.disabled = true; checkoutBtn.setAttribute('aria-disabled', 'true'); }
+      showError('Ordering is paused for now. Please check back soon.');
+      return;
+    }
     if (!cart.length || !checkoutBtn) return;
     showError('');
     checkoutBtn.disabled = true;
@@ -287,7 +295,7 @@
   function fail(message) {
     showError(message);
     if (checkoutBtn) {
-      checkoutBtn.disabled = cart.length === 0;
+      checkoutBtn.disabled = comingSoon() || cart.length === 0;
       checkoutBtn.textContent = 'Checkout';
     }
   }
