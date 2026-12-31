@@ -826,3 +826,26 @@ html.coming-soon .coming-soon-overlay {
   text-align: center;
   pointer-events: none;
 }
+
+/* ---- Word keychains (Fun section at the top, 27 word tags at $4.99) ---- */
+#fun { padding-top: 8px; }
+#fun .product-group { margin-top: 24px; }
+#fun-keychains .word-grid .shot { max-width: 100%; }
+#fun-keychains .word-grid .shot img { aspect-ratio: 1200 / 776; object-fit: contain; background: #ffffff; }
+#fun-keychains .word-grid h3 { margin-top: 10px; }
+#fun-keychains .word-grid .price { margin-top: 4px; }
+#fun-keychains .word-grid .buy { margin-top: 10px; }
+@media (min-width: 640px) {
+  #fun-keychains .word-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 24px; }
+  #fun-keychains .word-grid > li { flex: none; max-width: none; }
+}
+@media (min-width: 1000px) {
+  #fun-keychains .word-grid { grid-template-columns: repeat(4, 1fr); }
+}
+@media (max-width: 639px) {
+  /* compact two-column grid on phones */
+  #fun-keychains .word-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 12px; }
+  #fun-keychains .word-grid h3 { margin-top: 6px; font-size: 1.05rem; }
+  #fun-keychains .word-grid .price { font-size: 0.95rem; }
+  #fun-keychains .word-grid .buy { padding: 9px 12px; font-size: 0.85rem; min-width: 0; max-width: 100%; }
+}
