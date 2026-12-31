@@ -274,31 +274,15 @@ test('all eight cards are in the catalog at $6.99 and build eight inline line it
   );
 });
 
-test('27 Fun word keychains are in the catalog at $4.99 and build inline line items', () => {
-  const words = ['over', 'under', 'cooked', 'soft', 'stacked', 'auto', 'sync', 'ghost', 'rim', 'hard', 'reflect', 'snoot', 'gold', 'aura', 'dark', 'kodak', 'fuji', 'kentmere', 'ilford', 'agfa', 'konica', 'lucky', 'svema', 'orwo', 'rollei', 'foma', 'adox'];
-  assert.equal(words.length, 27);
-  const ids = words.map((w) => 'w_' + w);
+test('five Fun Keychains are in the catalog at $3.99 and build inline line items', () => {
+  const ids = ['aura', 'kodak400', 'ivapa', 'hediboy', 'darkroom'];
   for (const id of ids) {
-    assert.equal(__test.CATALOG[id].unit_amount, 499, id);
+    assert.equal(__test.CATALOG[id].unit_amount, 399, id);
   }
   const items = __test.parseItems({ items: ids.map((id) => ({ id, qty: 1 })) });
   const lines = __test.lineItemsFor(items, {});
-  assert.equal(lines.length, 27);
-  assert.ok(lines.every((l) => l.price_data.unit_amount === 499));
-  assert.deepEqual(lines.map((l) => l.price_data.product_data.name), words);
-  // catalog holds only the 8 cards, the full set and the 27 word keychains
-  assert.equal(Object.keys(__test.CATALOG).length, 8 + 1 + 27);
-});
-
-test('old $3.99 Fun keychain ids are no longer accepted', () => {
-  for (const id of ['aura', 'kodak400', 'ivapa', 'hediboy', 'darkroom']) {
-    assert.equal(__test.CATALOG[id], undefined, id);
-    assert.throws(() => __test.parseItems({ items: [{ id, qty: 1 }] }), undefined, id);
-  }
-});
-
-test('a word keychain plus a $6.99 card builds 499 and 699 line items', () => {
-  const items = __test.parseItems({ items: [{ id: 'w_ghost', qty: 1 }, { id: 'sunny16', qty: 1 }] });
-  const lines = __test.lineItemsFor(items, {});
-  assert.deepEqual(lines.map((l) => l.price_data.unit_amount), [499, 699]);
+  assert.deepEqual(
+    lines.map((l) => l.price_data.product_data.name),
+    ['aura', 'Kodak 400', 'i \u2764\ufe0f vapa', 'HEDIBOY', 'darkroom']
+  );
 });
